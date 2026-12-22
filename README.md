@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Attaur Rahman 👋
 
-<!--
-**attaurrahaman28/attaurrahaman28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an postgraduate engineering student at NIT Patna, building a strong foundation in software development, algorithms, and problem-solving.
 
-Here are some ideas to get you started:
+🚀 Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Software Development: Writing clean, object-oriented code and building practical applications
+• Data Structures & Algorithms: Strengthening core algorithmic thinking and complexity analysis
+• Embedded Systems & IoT: Exploring microcontroller programming and hardware-software integration
+
+🛠️ Technical Skills
+
+• Languages: Java, Python, C/C++
+• Tools & Platforms: Git, GitHub, VS Code, Jupyter Notebook, Arduino / Tinkercad
+• Core Concepts: Object-Oriented Programming (OOP), Data Structures & Algorithms
+
+📚 Relevant Coursework
+
+• Data Structures & Algorithms
+• Object-Oriented Programming
+• Digital Electronics & Microcontrollers
+
+📫 Connect With Me
+
+• LinkedIn: linkedin.com/in/attaurrahaman
+• Email: attaur8400@gmai.com
