@@ -1,26 +1,40 @@
-Hi, I'm Attaur Rahman 👋
+# Hi, I'm Attaur Rahaman 👋
 
-I'm an postgraduate engineering student at NIT Patna, building a strong foundation in software development, algorithms, and problem-solving.
+🎓 I'm a postgraduate student pursuing MCA at **National Institute of Technology, Patna**.
 
-🚀 Focus Areas
+I'm interested in software development, problem-solving and building practical applications. Currently, I'm strengthening my programming fundamentals, Data Structures & Algorithms and Java development skills.
 
-• Software Development: Writing clean, object-oriented code and building practical applications
-• Data Structures & Algorithms: Strengthening core algorithmic thinking and complexity analysis
-• Embedded Systems & IoT: Exploring microcontroller programming and hardware-software integration
+## 🚀 Focus Areas
 
-🛠️ Technical Skills
+- **Software Development:** Learning to develop clean, maintainable and practical software applications.
+- **Data Structures & Algorithms:** Practicing problem-solving and improving algorithmic thinking.
+- **Backend Development:** Exploring Java, databases and application development.
+- **Embedded Systems & IoT:** Interested in hardware-software integration and IoT technologies.
 
-• Languages: Java, Python, C/C++
-• Tools & Platforms: Git, GitHub, VS Code, Jupyter Notebook, Arduino / Tinkercad
-• Core Concepts: Object-Oriented Programming (OOP), Data Structures & Algorithms
+## 🛠️ Technical Skills
 
-📚 Relevant Coursework
+- **Programming Languages:** C, C++, Java, Python
+- **Database:** MySQL
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures & Algorithms, DBMS
+- **Tools:** Git, GitHub, VS Code
 
-• Data Structures & Algorithms
-• Object-Oriented Programming
-• Digital Electronics & Microcontrollers
+## 📚 Relevant Coursework
 
-📫 Connect With Me
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Digital Electronics & Microcontrollers
 
-• LinkedIn: linkedin.com/in/attaurrahaman
-• Email: attaur8400@gmai.com
+## 📈 My Learning Journey
+
+- Practicing Data Structures & Algorithms on GeeksforGeeks.
+- Currently working on a Java and MySQL-based Student Management System.
+- Continuously improving programming and software development skills.
+
+## 📫 Connect With Me
+
+- **LinkedIn:** https://linkedin.com/in/attaurrahaman
+- **Email:** attaur8400@gmail.com
+
